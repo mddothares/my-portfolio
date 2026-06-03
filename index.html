@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Hares | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Md. Hares. Computer Science & Engineering student at Independent University Bangladesh, experienced sales specialist, fitness trainer, and service director.">
+    <meta name="keywords" content="Md. Hares, Hares, CSE Independent University Bangladesh, SkyTech Solutions, Portfolio, Web Developer, Fitness Trainer, Interact Club">
+    <meta name="author" content="Md. Hares">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mddothares.github.io/">
+    <meta property="og:title" content="Md. Hares | Personal Portfolio">
+    <meta property="og:description" content="Personal portfolio of Md. Hares. BSc in Computer Science and Engineering student, professional leader, and fitness enthusiast.">
+    <meta property="og:image" content="assets/profile.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Md. Hares | Personal Portfolio">
+    <meta property="twitter:description" content="Personal portfolio of Md. Hares. BSc in Computer Science and Engineering student, professional leader, and fitness enthusiast.">
+    <meta property="twitter:image" content="assets/profile.jpg">
+
+    <!-- Fonts and Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Hares<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link active">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <button id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container grid-2">
+                <div class="hero-content fade-in-section">
+                    <span class="badge hero-badge">Welcome to my portfolio</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Md. Hares</span>
+                    </h1>
+                    <h2 class="hero-subtitle">BSc in Computer Science & Engineering Student</h2>
+                    <p class="hero-desc">
+                        A highly motivated and versatile professional with experience in software learning, fitness training, and international service leadership. I excel at organizing impactful programs, managing multidisciplinary tasks, and driving meaningful community engagement.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" id="hero-contact-btn">Get In Touch</a>
+                        <a href="assets/cv.pdf" class="btn btn-outline" download id="hero-cv-btn">
+                            <i class="fa-solid fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">IUB</span>
+                            <span class="stat-lbl">Undergraduate</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Dhaka</span>
+                            <span class="stat-lbl">Location</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">5+</span>
+                            <span class="stat-lbl">Voluntary Projects</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container fade-in-section">
+                    <div class="profile-frame">
+                        <div class="profile-glow"></div>
+                        <img src="assets/profile.jpg" alt="Md. Hares" class="profile-img" id="profile-img">
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About & Details Section -->
+        <section class="about-section section" id="about">
+            <div class="container">
+                <div class="section-header text-center fade-in-section">
+                    <span class="badge">Profile</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <div class="grid-about fade-in-section">
+                    <div class="about-bio card-glass">
+                        <h3 class="card-title"><i class="fa-solid fa-user-tie"></i> Biography</h3>
+                        <p>
+                            I am a Computer Science and Engineering student at Independent University Bangladesh (IUB) in Dhaka. My interest lies in building robust software solutions, applying problem-solving skills to real-world challenges, and contributing to community leadership.
+                        </p>
+                        <p>
+                            Beyond technical pursuits, I am passionate about physical health and community support. I have worked as a Fitness Trainer and held leadership roles in voluntary organizations like the Rotary and Interact Clubs, which helped me hone my interpersonal skills and develop a strong capability to work in multidisciplinary teams under pressure.
+                        </p>
+                        <div class="hobbies-container">
+                            <h4 class="small-title">Interests & Hobbies</h4>
+                            <div class="tags-group">
+                                <span class="tag-badge"><i class="fa-solid fa-dumbbell"></i> Gym Training</span>
+                                <span class="tag-badge"><i class="fa-solid fa-users"></i> Social Networking</span>
+                                <span class="tag-badge"><i class="fa-solid fa-code"></i> Coding</span>
+                                <span class="tag-badge"><i class="fa-solid fa-handshake-angle"></i> Volunteering</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details card-glass">
+                        <h3 class="card-title"><i class="fa-solid fa-address-card"></i> Personal Details</h3>
+                        <ul class="details-list">
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email</span>
+                                    <a href="mailto:haresgss1@gmail.com" class="detail-val link-hover" id="detail-email">haresgss1@gmail.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Phone</span>
+                                    <a href="tel:+8801629804990" class="detail-val link-hover" id="detail-phone">+880 1629-804990</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Address</span>
+                                    <span class="detail-val">Block C, Road 2, Bashundhara R/A, 1229 Dhaka</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Date of Birth</span>
+                                    <span class="detail-val">May 7, 2002</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-globe"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">University Portal</span>
+                                    <a href="http://iub.ac.bd" target="_blank" rel="noopener noreferrer" class="detail-val link-hover" id="detail-univ-web">iub.ac.bd</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-brands fa-linkedin"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/md-hares-111a48244" target="_blank" rel="noopener noreferrer" class="detail-val link-hover" id="detail-linkedin">linkedin.com/in/md-hares-111a48244</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education-section section alt-bg" id="education">
+            <div class="container">
+                <div class="section-header text-center fade-in-section">
+                    <span class="badge">Academics</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline fade-in-section">
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-glass">
+                            <span class="timeline-date">Sep 2023 - Present</span>
+                            <h3 class="timeline-title">BSc in Computer Science and Engineering</h3>
+                            <h4 class="timeline-institution">Independent University Bangladesh (IUB)</h4>
+                            <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</span>
+                            <p class="timeline-desc">Currently pursuing undergraduate studies in Computer Science and Engineering, building core skills in programming, algorithms, database management, and software development methodologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-glass">
+                            <span class="timeline-date">Jan 2018 - Jan 2020</span>
+                            <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+                            <h4 class="timeline-institution">Comilla Govt. City College</h4>
+                            <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                            <p class="timeline-desc">Completed high school certificate majoring in Science, focusing on Mathematics, Physics, Chemistry, and Information Technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-glass">
+                            <span class="timeline-date">Jan 2016 - Jan 2018</span>
+                            <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+                            <h4 class="timeline-institution">Comilla Modern High School</h4>
+                            <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                            <p class="timeline-desc">Secondary education with science major, building analytical reasoning, scientific fundamentals, and math basics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Volunteering Section -->
+        <section class="experience-section section" id="experience">
+            <div class="container">
+                <div class="section-header text-center fade-in-section">
+                    <span class="badge">Journey</span>
+                    <h2 class="section-title">Experience & Volunteering</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="tabs-container fade-in-section">
+                    <div class="tabs-header" id="exp-tabs">
+                        <button class="tab-btn active" data-tab="employment" id="tab-employment">
+                            <i class="fa-solid fa-briefcase"></i> Employment
+                        </button>
+                        <button class="tab-btn" data-tab="volunteer" id="tab-volunteer">
+                            <i class="fa-solid fa-handshake-angle"></i> Volunteer Work
+                        </button>
+                    </div>
+
+                    <div class="tabs-content">
+                        <!-- Employment Tab Pane -->
+                        <div class="tab-pane active" id="pane-employment">
+                            <div class="experience-grid">
+                                <!-- Employment 1 -->
+                                <div class="experience-card card-glass">
+                                    <div class="exp-header">
+                                        <div class="exp-title-group">
+                                            <h3 class="exp-role">Sales Specialist</h3>
+                                            <h4 class="exp-company">SkyTech Solutions</h4>
+                                        </div>
+                                        <span class="exp-date">May 2026 - Jun 2026</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</span>
+                                    <ul class="exp-details">
+                                        <li>Developed and maintained strong client relationships to drive sales growth and customer retention in a competitive market.</li>
+                                        <li>Identified and targeted potential customers through market research and lead generation techniques to expand the sales pipeline.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Employment 2 -->
+                                <div class="experience-card card-glass">
+                                    <div class="exp-header">
+                                        <div class="exp-title-group">
+                                            <h3 class="exp-role">Fitness Trainer</h3>
+                                            <h4 class="exp-company">Rush Fitness Gym</h4>
+                                        </div>
+                                        <span class="exp-date">Sep 2022 - Sep 2023</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                                    <ul class="exp-details">
+                                        <li>Managed daily gym maintenance, ensuring safety, cleanliness, and quality operation standards.</li>
+                                        <li>Trained and guided trainees of various fitness levels, helping them set and reach physical conditioning milestones safely.</li>
+                                        <li>Designed personalized workout plans and tailored nutrition programs for diverse client profiles.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Employment 3 -->
+                                <div class="experience-card card-glass">
+                                    <div class="exp-header">
+                                        <div class="exp-title-group">
+                                            <h3 class="exp-role">International Service Director</h3>
+                                            <h4 class="exp-company">Interact Club of Comilla Lalmai</h4>
+                                        </div>
+                                        <span class="exp-date">Jan 2022 - Dec 2022</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                                    <ul class="exp-details">
+                                        <li>Initiated and maintained strong relationships and communications with sister Interact Clubs.</li>
+                                        <li>Co-planned global and regional voluntary programs, streamlining logistics and local outreach.</li>
+                                        <li>Invited and mentored youth for social works on local, national, and international stages.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Volunteer Tab Pane -->
+                        <div class="tab-pane" id="pane-volunteer">
+                            <div class="experience-grid">
+                                <!-- Volunteer 1 -->
+                                <div class="experience-card card-glass">
+                                    <div class="exp-header">
+                                        <div class="exp-title-group">
+                                            <h3 class="exp-role">Volunteer Program Manager</h3>
+                                            <h4 class="exp-company">Rotary International Week</h4>
+                                        </div>
+                                        <span class="exp-date">May 2023</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                                    <ul class="exp-details">
+                                        <li>Organized logistics for distributing hygiene and sanitary supplies to underprivileged communities.</li>
+                                        <li>Led waste disposal and environmental cleanliness drives in public areas.</li>
+                                        <li>Conducted public workshops to raise health, sanitation, and disease prevention awareness.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Volunteer 2 -->
+                                <div class="experience-card card-glass">
+                                    <div class="exp-header">
+                                        <div class="exp-title-group">
+                                            <h3 class="exp-role">Volunteer Program Manager</h3>
+                                            <h4 class="exp-company">Interact Club Event</h4>
+                                        </div>
+                                        <span class="exp-date">Oct 2023 - Nov 2023</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Cumilla, Bangladesh</span>
+                                    <ul class="exp-details">
+                                        <li>Served as main stage host for major events, presenting schedules and coordinating speaker line-ups.</li>
+                                        <li>Fostered relationship-building between participants, guests, and organizers.</li>
+                                        <li>Managed logistics, catering, and guest seating, resolving event glitches in real-time.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Languages Section -->
+        <section class="skills-section section alt-bg" id="skills">
+            <div class="container">
+                <div class="section-header text-center fade-in-section">
+                    <span class="badge">Proficiency</span>
+                    <h2 class="section-title">Skills & Languages</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid fade-in-section">
+                    <!-- Skills Category 1: Professional / Soft Skills -->
+                    <div class="skills-category card-glass">
+                        <h3 class="category-title"><i class="fa-solid fa-gears"></i> Core Skills</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">Problem Solving</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Calm Under Pressure</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Supervisory & Management</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Effective Communication</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Teamwork & Collaboration</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Continuous Growth</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 2: Domain Specialties & Languages -->
+                    <div class="skills-container-sub">
+                        <!-- Specialty skills -->
+                        <div class="skills-category card-glass">
+                            <h3 class="category-title"><i class="fa-solid fa-dumbbell"></i> Fitness & Health Specialty</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">Workout & Training Planning</span>
+                                    <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Trainee Coaching & Guidance</span>
+                                    <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Languages -->
+                        <div class="languages-category card-glass">
+                            <h3 class="category-title"><i class="fa-solid fa-language"></i> Languages</h3>
+                            <div class="languages-list">
+                                <div class="lang-item">
+                                    <span class="lang-name">Bengali</span>
+                                    <div class="lang-rating">
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="lang-level">Native</span>
+                                    </div>
+                                </div>
+                                <div class="lang-item">
+                                    <span class="lang-name">English</span>
+                                    <div class="lang-rating">
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="lang-level">Fluent</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="section-header text-center fade-in-section">
+                    <span class="badge">Get in touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid fade-in-section">
+                    <!-- Contact Information Cards -->
+                    <div class="contact-info">
+                        <div class="contact-card card-glass">
+                            <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <h3>Email Me</h3>
+                            <p>For inquiries, projects, and collaboration.</p>
+                            <a href="mailto:haresgss1@gmail.com" class="contact-link" id="contact-mail-link">haresgss1@gmail.com</a>
+                        </div>
+
+                        <div class="contact-card card-glass">
+                            <div class="card-icon"><i class="fa-solid fa-phone"></i></div>
+                            <h3>Call Me</h3>
+                            <p>Available for voice calls & WhatsApp.</p>
+                            <a href="tel:+8801629804990" class="contact-link" id="contact-phone-link">+880 1629-804990</a>
+                        </div>
+
+                        <div class="contact-card card-glass">
+                            <div class="card-icon"><i class="fa-brands fa-linkedin"></i></div>
+                            <h3>LinkedIn</h3>
+                            <p>Connect with me professionally.</p>
+                            <a href="https://linkedin.com/in/md-hares-111a48244" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-linkedin-link">View My Profile</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-container card-glass">
+                        <h3 class="form-title">Send a Message</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" placeholder="Project Collaboration" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loader hidden"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+                            </button>
+                            <div id="form-status" class="form-status hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <a href="#" class="logo">
+                    <span class="logo-accent">&lt;</span>Hares<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="footer-desc">BSc in CSE Student | Health & Fitness Coach | Social Service Leader</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="mailto:haresgss1@gmail.com" aria-label="Email" id="footer-social-email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/md-hares-111a48244" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" id="footer-social-linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="tel:+8801629804990" aria-label="Phone" id="footer-social-phone"><i class="fa-solid fa-phone"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="footer-year">2026</span> Md. Hares. All Rights Reserved.</p>
+                <p class="footer-credits">Designed with <i class="fa-solid fa-heart text-danger"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
