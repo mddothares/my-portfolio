@@ -716,6 +716,12 @@ h1, h2, h3, h4, h5, h6 {
     width: 50%;
     opacity: 0; /* Animated in via JS */
     transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.timeline-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .timeline-item.left {
